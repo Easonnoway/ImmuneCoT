@@ -1,0 +1,37 @@
+# Local settings and caches
+config/config.yaml
+.env
+.venv/
+.claude/
+.DS_Store
+__pycache__/
+*.py[cod]
+.cache/
+.ruff_cache/
+.pytest_cache/
+
+# Keep inputs, generations and model artifacts outside the source tree.
+/data/
+/datasets/
+/models/
+output/
+results/
+server-snapshot-*/
+checkpoint-*/
+wandb/
+logs/
+*.log
+*.json
+*.jsonl
+*.ndjson
+*.csv
+*.tsv
+*.parquet
+*.arrow
+*.zip
+*.tar
+*.gz
+*.safetensors
+*.bin
+*.pt
+*.ckpt

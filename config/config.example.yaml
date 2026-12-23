@@ -1,0 +1,15 @@
+# Stage 01 only. Copy this file to config/config.yaml and supply the key
+# through DEEPSEEK_API_KEY. Set AGENT_MODEL to override the selected model.
+agent:
+  deepseek:
+    base_url: "https://api.deepseek.com/v1"
+    model: "deepseek-v4-pro"
+  # An alternative OpenAI-compatible endpoint. Check the URL before using
+  # AGENT_PROVIDER=openai and OPENAI_API_KEY. Specify the model explicitly.
+  openai:
+    base_url: "https://api.openai.com/v1"
+    model: ""
+
+# Optional for direct Python use. The shell launcher passes MODEL_PATH.
+target_model:
+  default_path: ""
